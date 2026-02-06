@@ -31,6 +31,7 @@
 		if (pscanf("/proc/stat", "%*s %Lf %Lf %Lf %Lf %Lf %Lf %Lf",
 		           &a[0], &a[1], &a[2], &a[3], &a[4], &a[5], &a[6])
 		    != 7) {
+
 			return NULL;
 		}
 		if (b[0] == 0) {
